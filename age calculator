@@ -1,0 +1,10 @@
+name = input("Enter your name: ")
+birth_year = int(input("Enter your birth year: "))
+current_year = 2025
+age = current_year - birth_year
+hobby = input("Enter your favorite hobby: ")
+print("\n===== PERSONAL SUMMARY =====")
+print(f"Hello {name}!")
+print(f"You are {age} years old.")
+print(f"Your favorite hobby is {hobby}.")
+print("Keep enjoying your hobby and have a great day!")
